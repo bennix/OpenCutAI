@@ -1,6 +1,6 @@
 # OpenCut AI
 
-> **License / 许可:** Original code authored by bennix: **GPL-3.0-only**.
+> **License / 许可:** Original code authored by bennix: **MITNC-1.0**.
 > Upstream and third-party material retain their original terms and notices.
 > See [LICENSE](LICENSE) and [LICENSING.md](LICENSING.md) for the current licensing scope.
 
@@ -223,7 +223,7 @@ See our [Contributing Guide](.github/CONTRIBUTING.md) for detailed setup instruc
 
 ## License
 
-[MIT LICENSE](LICENSE)
+[Upstream MIT license](LICENSES/previous-root-LICENSE.txt)
 
 ---
 
